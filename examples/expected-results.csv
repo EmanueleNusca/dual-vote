@@ -1,0 +1,4 @@
+option,positive_count,rejection_count,total_marks,net_score,neutral_energy
+A,3,3,6,0,6
+B,2,3,5,-1,4
+C,1,0,1,1,0
