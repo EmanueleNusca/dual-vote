@@ -29,3 +29,6 @@ If you find a discrepancy, share the ballots and your tally. If you compare voti
 - [La Scelta Perfetta: the Dual Vote](https://www.lasceltaperfetta.it/info-metodo-e-progetto/il-voto-duale/)
 - [Gioco dei Voti](https://giocodeivoti.it/gdv/): the wider civic project
 - [Research paper: The Perfect Choice and The Dual Vote: A New Paradigm for Democratic Decisions](https://uis.world/6-eng.pdf), Emanuele Nusca, 31 March 2025, pp. 5 and 7–8 for the tally.
+
+- [La Scelta Perfetta manual (2017, 16 languages)](https://www.lasceltaperfetta.it/info-metodo-e-progetto/manuale-uso/)
+- [Cite the English paper on Zenodo (DOI: 10.5281/zenodo.25096165)](https://doi.org/10.5281/zenodo.25096165)
