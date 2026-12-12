@@ -29,3 +29,6 @@ Se i conti non ti tornano, porta le schede e il tuo conteggio. Se vuoi confronta
 - [La Scelta Perfetta: il Voto Duale](https://www.lasceltaperfetta.it/info-metodo-e-progetto/il-voto-duale/)
 - [Gioco dei Voti](https://giocodeivoti.it/gdv/): il progetto civico più ampio
 - [Paper: La Scelta Perfetta e il Voto Duale: un Nuovo Paradigma per Decisioni Democratiche](https://uis.world/6-ita.pdf), Emanuele Nusca, 31 marzo 2025.
+
+- [Manuale de La Scelta Perfetta (2017, 16 lingue)](https://www.lasceltaperfetta.it/info-metodo-e-progetto/manuale-uso/)
+- [Paper in inglese su Zenodo (DOI: 10.5281/zenodo.25096165)](https://doi.org/10.5281/zenodo.25096165)
